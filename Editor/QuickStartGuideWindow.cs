@@ -2,7 +2,7 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace EventAudit.Editor
+namespace EventAuditor.Editor
 {
     /// <summary>
     /// Auto-opening Quick Start Guide shown once when the package is first added to a Unity project,

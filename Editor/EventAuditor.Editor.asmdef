@@ -1,6 +1,6 @@
 {
-    "name": "EventAudit.Editor",
-    "rootNamespace": "EventAudit.Editor",
+    "name": "EventAuditor.Editor",
+    "rootNamespace": "EventAuditor.Editor",
     "references": [],
     "includePlatforms": [
         "Editor"
