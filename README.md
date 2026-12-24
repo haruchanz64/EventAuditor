@@ -192,3 +192,7 @@ The package includes EditMode NUnit tests under `Tests/Editor/` runnable from **
 ## License
 
 [MIT](LICENSE)
+
+## Architecture & Codebase Guide
+
+See [Documentation~/ARCHITECTURE.md](Documentation~/ARCHITECTURE.md) for the assembly dependency graph, folder map, execution flow, extension points, and test suite.
